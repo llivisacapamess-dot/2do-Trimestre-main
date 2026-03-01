@@ -1,0 +1,62 @@
+<div style="
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+  width: 280px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+">
+
+  <h3 style="color:#b3e5fc; margin-bottom:12px;">
+    Distancia Ultrasónica
+  </h3>
+
+  <!-- Barra de referencia por colores -->
+  <div style="
+    height: 12px;
+    background: linear-gradient(
+      to right,
+      #2c5364 0%,
+      #2c5364 33%,
+      #1e88e5 33%,
+      #1e88e5 66%,
+      #e53935 66%,
+      #e53935 100%
+    );
+    border-radius: 6px;
+    margin-bottom: 14px;
+  "></div>
+
+  <!-- Pista -->
+  <div style="
+    position: relative;
+    height: 50px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 10px;
+  ">
+    <div style="
+      position: absolute;
+      top: 10px;
+      left: min(calc({{ value }} * 3%), 85%);
+      font-size: 28px;
+      transition: left 0.4s ease;
+    ">
+      🚗
+    </div>
+  </div>
+
+  <!-- Valor -->
+  <div style="
+    font-size: 32px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+  ">
+    {{ value }} cm
+  </div>
+
+</div>
